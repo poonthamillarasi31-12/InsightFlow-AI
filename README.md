@@ -104,3 +104,7 @@ To transform social media text into actionable insights using machine learning a
 ---
 
 **Developed as an AI & Data Science project.**
+
+## Dashboard Preview
+
+![InsightFlow AI Dashboard](screenshots/home.png)
